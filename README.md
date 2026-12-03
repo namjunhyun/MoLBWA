@@ -14,6 +14,18 @@
 > 현재는 **GC0308 IR 카메라**로 교체되어 `src/uvc_gaze_test.py`가 진입점.
 > 알고리즘: [JEOresearch/EyeTracker](https://github.com/JEOresearch/EyeTracker) (Orlosky 검출기) + numpy2 overflow 수정.
 
+## 하위 프로젝트 (브랜치)
+
+main 은 착용형 시선 3D 매핑(본체)이고, 시선을 실제 로봇 동작으로 잇는 작업은 아래 브랜치에 있습니다.
+
+| 브랜치 | 내용 | 마지막 갱신 |
+|---|---|---|
+| [`feat/gaze-hri-pick-place`](https://github.com/namjunhyun/MoLBWA/tree/feat/gaze-hri-pick-place) | **시선 → 로봇팔 컵 옮기기** — 시선 브리지, 태그 앵커, 탑다운 클릭, YOLO 워커 | 2026-10-12 |
+| [`양팔로봇`](https://github.com/namjunhyun/MoLBWA/tree/%EC%96%91%ED%8C%94%EB%A1%9C%EB%B4%87) | **양팔 로봇** — 책상 태그 등록·캘리브레이션과 배치 실측 | 2026-10-31 |
+| [`feat/so101-arm`](https://github.com/namjunhyun/MoLBWA/tree/feat/so101-arm) · [`fix/so101-runnable`](https://github.com/namjunhyun/MoLBWA/tree/fix/so101-runnable) | **SO-ARM101 음용 보조** — 시선으로 컵 선택 → 파지·음용 보조, 좌표계 결함 7건 수리, 하드웨어 없는 검증 스위트 | 2026-08-19 |
+| [`feat/g1-emotional-demo`](https://github.com/namjunhyun/MoLBWA/tree/feat/g1-emotional-demo) | **Unitree G1 교감 데모** — 휴머노이드 상호작용 정책·웹 패널, 포디움 버튼 누르기 궤적 | 2026-11-18 |
+| [`feat/ov9281-stereo`](https://github.com/namjunhyun/MoLBWA/tree/feat/ov9281-stereo) | **OV9281 스테레오** — 내부·외부 캘리브레이션 확정과 정렬 검사 | 2026-10-27 |
+
 ## 한 줄 요약
 ```
 IR 눈 카메라 → 동공/시선 벡터 (Orlosky 3D 트래커)
